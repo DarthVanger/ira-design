@@ -2,6 +2,7 @@ body {
   background: #f8f6f3;
   font-family: "Roboto", sans-serif;
   color: #333;
+  font-size: 1.4rem;
 }
 
 h1 {
@@ -35,6 +36,6 @@ div.divider {
   text-align: center;
 }
 
-p {
-  font-size: 1.4rem;
+ul li::marker {
+  color: purple;
 }
