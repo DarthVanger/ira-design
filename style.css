@@ -1,7 +1,7 @@
 body {
   background: #f8f6f3;
   font-family: "Roboto", sans-serif;
-  color: #222;
+  color: #333;
 }
 
 h1 {
@@ -9,8 +9,18 @@ h1 {
   text-align: center;
 }
 
+.h1-subheading {
+  font-size: 0.8em;
+  font-weight: 500;
+}
+
 h2 {
-  font-size: 3em;
+  font-size: 4em;
+}
+
+.h2-subheading {
+  font-weight: 500;
+  font-size: 0.8em;
 }
 
 .gallery {
@@ -19,4 +29,12 @@ h2 {
 .gallery > img {
   max-width: 100%; 
   margin: 50px 0;
+}
+
+div.divider {
+  text-align: center;
+}
+
+p {
+  font-size: 1.4rem;
 }
