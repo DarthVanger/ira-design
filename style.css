@@ -36,6 +36,22 @@ div.divider {
   text-align: center;
 }
 
+img.divider {
+  max-width: 100%;
+}
+
 ul li::marker {
   color: purple;
+}
+
+@media (max-width: 720px) {
+  body {
+    font-size: 1.2rem;
+  }
+  h1 {
+    font-size: 2em;
+  }
+  h2 {
+    font-size: 1.5em;
+  }
 }
