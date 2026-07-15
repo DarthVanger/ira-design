@@ -1,0 +1,22 @@
+body {
+  background: #f8f6f3;
+  font-family: "Roboto", sans-serif;
+  color: #222;
+}
+
+h1 {
+  font-size: 5em;
+  text-align: center;
+}
+
+h2 {
+  font-size: 3em;
+}
+
+.gallery {
+  text-align: center;
+}
+.gallery > img {
+  max-width: 100%; 
+  margin: 50px 0;
+}
